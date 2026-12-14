@@ -38,6 +38,78 @@
   "award": ["All-Ireland Champion Coach Hire of the Year", "AIBF Business All-Star"]
 }
 </script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How far ahead should I book?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "As early as you can, especially for weddings, May to September, and big match or concert days. We can often help at short notice too, so ring the office."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is the price fixed?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The price on your quote is the price you pay, as long as the trip stays as quoted."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can there be extra charges?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Anything that affects the price, such as extra stops, waiting time, late finishes or a fuel surcharge, is shown on your quote before you confirm."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How early should we be at the pickup?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Please be there 5 minutes before departure. Where the pickup is a public bus stop, our driver can't block it to wait for late passengers."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can we make stops along the way?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Add them in the notes on the quote form and we'll build them into the plan and the price."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What about luggage?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Full-size coaches have under-floor luggage space. Tell us roughly how much you're bringing, for airport runs and tours especially, and we'll make sure it fits."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who do we call on the day?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ring the office on 01 847 3487, Monday to Friday, 09:00–17:00. Everything you need for the day is on your booking confirmation."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who will actually run our trip?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Coach Hire Direct is run by Nolan Coaches. Your trip is operated by our own vehicles and drivers."
+   }
+  }
+ ]
+}
+</script>
 <style>
 @font-face{font-family:"Big Shoulders Display";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/big-shoulders-display-latin-800-normal.woff2) format("woff2")}
 @font-face{font-family:"Big Shoulders Display";font-style:normal;font-weight:900;font-display:swap;src:url(fonts/big-shoulders-display-latin-900-normal.woff2) format("woff2")}
@@ -284,6 +356,8 @@ footer a{color:var(--muted)}
 
 /* Phones: room at the bottom for the call and quote bar, and bigger tap targets */
 @media (max-width:620px){footer{padding-bottom:120px}footer ul{gap:10px}.svc a{padding:8px 0}}
+.svc h3 a.svc-link{color:inherit;text-decoration:none}
+.svc h3 a.svc-link:hover{color:var(--blue)}
 </style>
 </head>
 <body>
@@ -361,7 +435,7 @@ footer a{color:var(--muted)}
         </div>
         <p class="err" id="err" role="alert"></p>
         <button class="btn" type="submit">Request my quote</button>
-        <p class="small">We use your details to prepare your quote and run your trip. See our <a href="privacy.html">privacy notice</a>.</p>
+        <p class="small">We use your details to prepare your quote and run your trip. See our <a href="/privacy">privacy notice</a>.</p>
       </form>
 
       <div class="done" aria-live="polite">
@@ -410,14 +484,14 @@ footer a{color:var(--muted)}
       <p>From a 14-seat minibus for a stag to double deckers for a conference, one call covers it.</p>
     </div>
     <div class="services">
-      <article class="svc"><h3>Weddings</h3><p>Guests from church to hotel and home again, on time and in the right order.</p><a href="#quote" data-occ="Wedding">Quote a wedding →</a></article>
-      <article class="svc"><h3>Schools &amp; colleges</h3><p>School tours, sports fixtures, open days and campus shuttles.</p><a href="#quote" data-occ="School or college trip">Quote a school trip →</a></article>
-      <article class="svc"><h3>Corporate &amp; staff shuttles</h3><p>Daily staff routes and contract hire, with electric buses available.</p><a href="#quote" data-occ="Corporate / staff shuttle">Quote corporate →</a></article>
-      <article class="svc"><h3>Airport &amp; port</h3><p>Dublin Airport and Dublin Port transfers for groups and luggage.</p><a href="#quote" data-occ="Airport or port transfer">Quote a transfer →</a></article>
-      <article class="svc"><h3>Tours</h3><p>Day tours and trips away for groups starting in Dublin, including work for tour operators.</p><a href="#quote" data-occ="Tour">Quote a tour →</a></article>
-      <article class="svc"><h3>Sports &amp; golf</h3><p>Rugby teams, GAA and soccer clubs, supporters' buses and golf tours.</p><a href="#quote" data-occ="Sports club">Quote a club trip →</a></article>
-      <article class="svc"><h3>Concerts &amp; events</h3><p>Gigs, festivals and match days, with a pickup point that suits the group.</p><a href="#quote" data-occ="Concert or event">Quote an event →</a></article>
-      <article class="svc"><h3>Days out</h3><p>Parish trips, active retirement groups, hen and stag parties, family occasions.</p><a href="#quote" data-occ="Day out / private group">Quote a day out →</a></article>
+      <article class="svc"><h3><a class="svc-link" href="/wedding-coach-hire">Weddings</a></h3><p>Guests from church to hotel and home again, on time and in the right order.</p><a href="#quote" data-occ="Wedding">Quote a wedding →</a></article>
+      <article class="svc"><h3><a class="svc-link" href="/school-tour-buses">Schools &amp; colleges</a></h3><p>School tours, sports fixtures, open days and campus shuttles.</p><a href="#quote" data-occ="School or college trip">Quote a school trip →</a></article>
+      <article class="svc"><h3><a class="svc-link" href="/corporate-coach-hire">Corporate &amp; staff shuttles</a></h3><p>Daily staff routes and contract hire, with electric buses available.</p><a href="#quote" data-occ="Corporate / staff shuttle">Quote corporate →</a></article>
+      <article class="svc"><h3><a class="svc-link" href="/airport-transfers">Airport &amp; port</a></h3><p>Dublin Airport and Dublin Port transfers for groups and luggage.</p><a href="#quote" data-occ="Airport or port transfer">Quote a transfer →</a></article>
+      <article class="svc"><h3><a class="svc-link" href="/coach-tours">Tours</a></h3><p>Day tours and trips away for groups starting in Dublin, including work for tour operators.</p><a href="#quote" data-occ="Tour">Quote a tour →</a></article>
+      <article class="svc"><h3><a class="svc-link" href="/sports-team-transport">Sports &amp; golf</a></h3><p>Rugby teams, GAA and soccer clubs, supporters' buses and golf tours.</p><a href="#quote" data-occ="Sports club">Quote a club trip →</a></article>
+      <article class="svc"><h3><a class="svc-link" href="/event-coach-hire">Concerts &amp; events</a></h3><p>Gigs, festivals and match days, with a pickup point that suits the group.</p><a href="#quote" data-occ="Concert or event">Quote an event →</a></article>
+      <article class="svc"><h3><a class="svc-link" href="/group-day-trips">Days out</a></h3><p>Parish trips, active retirement groups, hen and stag parties, family occasions.</p><a href="#quote" data-occ="Day out / private group">Quote a day out →</a></article>
     </div>
   </div>
 </section>
@@ -456,9 +530,8 @@ footer a{color:var(--muted)}
 
 <section id="locations" aria-labelledby="loc-title" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><h2 id="loc-title">Where we pick up</h2><p>We cover Dublin and the commuter belt in Kildare, Meath, Wicklow and Louth. Pick your area to start a quote.</p></div>
-    <!-- Later: each of these can become its own page (e.g. /coach-hire-swords) to help with Google searches -->
-    <div class="locs"><a href="#quote" data-from="Dublin City">Dublin City</a><a href="#quote" data-from="Swords">Swords</a><a href="#quote" data-from="Malahide">Malahide</a><a href="#quote" data-from="Blanchardstown">Blanchardstown</a><a href="#quote" data-from="Lucan">Lucan</a><a href="#quote" data-from="Tallaght">Tallaght</a><a href="#quote" data-from="Dún Laoghaire">Dún Laoghaire</a><a href="#quote" data-from="Bray">Bray</a><a href="#quote" data-from="Greystones">Greystones</a><a href="#quote" data-from="Naas">Naas</a><a href="#quote" data-from="Maynooth">Maynooth</a><a href="#quote" data-from="Celbridge">Celbridge</a><a href="#quote" data-from="Ashbourne">Ashbourne</a><a href="#quote" data-from="Dunboyne">Dunboyne</a><a href="#quote" data-from="Navan">Navan</a><a href="#quote" data-from="Drogheda">Drogheda</a></div>
+    <div class="sec-head"><h2 id="loc-title">Where we pick up</h2><p>We cover Dublin and the commuter belt in Kildare, Meath, Wicklow and Louth. Pick your area for local trips and a quick quote.</p></div>
+    <div class="locs"><a href="/coach-hire-dublin">Dublin City</a><a href="/coach-hire-swords">Swords</a><a href="/coach-hire-malahide">Malahide</a><a href="/coach-hire-blanchardstown">Blanchardstown</a><a href="/coach-hire-lucan">Lucan</a><a href="/coach-hire-tallaght">Tallaght</a><a href="/coach-hire-dun-laoghaire">Dún Laoghaire</a><a href="/coach-hire-bray">Bray</a><a href="/coach-hire-greystones">Greystones</a><a href="/coach-hire-naas">Naas</a><a href="/coach-hire-maynooth">Maynooth</a><a href="/coach-hire-celbridge">Celbridge</a><a href="/coach-hire-ashbourne">Ashbourne</a><a href="/coach-hire-dunboyne">Dunboyne</a><a href="/coach-hire-navan">Navan</a><a href="/coach-hire-drogheda">Drogheda</a></div>
   </div>
 </section>
 
@@ -513,9 +586,9 @@ footer a{color:var(--muted)}
       coachhiredirect.ie · coachhiredirect.com
       <div class="slogan">Moving Ireland Forward</div>
     </div>
-    <div><b>Services</b><ul><li><a href="#services">Weddings</a></li><li><a href="#services">School trips</a></li><li><a href="#services">Corporate &amp; shuttles</a></li><li><a href="#services">Airport &amp; port transfers</a></li><li><a href="#services">Tours</a></li></ul></div>
-    <div><b>Areas we cover</b><ul><li><a href="#locations">Dublin</a></li><li><a href="#locations">Kildare</a></li><li><a href="#locations">Meath</a></li><li><a href="#locations">Wicklow</a></li><li><a href="#locations">All areas</a></li></ul></div>
-    <div><b>Help</b><ul><li><a href="#quote">Get a free quote</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Contact</a></li><li><a href="privacy.html">Privacy notice</a></li></ul></div>
+    <div><b>Services</b><ul><li><a href="/wedding-coach-hire">Weddings</a></li><li><a href="/school-tour-buses">Schools &amp; colleges</a></li><li><a href="/corporate-coach-hire">Corporate &amp; staff shuttles</a></li><li><a href="/airport-transfers">Airport &amp; port transfers</a></li><li><a href="/coach-tours">Tours</a></li></ul></div>
+    <div><b>Areas we cover</b><ul><li><a href="/coach-hire-dublin">Dublin City</a></li><li><a href="/coach-hire-swords">Swords</a></li><li><a href="/coach-hire-bray">Bray</a></li><li><a href="/coach-hire-naas">Naas</a></li><li><a href="/coach-hire-navan">Navan</a></li><li><a href="#locations">All areas</a></li></ul></div>
+    <div><b>Help</b><ul><li><a href="#quote">Get a free quote</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Contact</a></li><li><a href="/privacy">Privacy notice</a></li></ul></div>
   </div>
 </footer>
 
@@ -556,6 +629,12 @@ footer a{color:var(--muted)}
 
   // Area buttons fill in the pickup. Picking another area swaps it, but anything typed is never overwritten.
   document.querySelectorAll("[data-from]").forEach(function(a){a.addEventListener("click",function(){if(!pickup.value||pickup.value===pickup.dataset.auto){pickup.value=a.dataset.from;pickup.dataset.auto=a.dataset.from;unmark(pickup);}});});
+
+  // Service and area pages link here with ?occ= or ?from= to fill in the form
+  try{var qp=new URLSearchParams(location.search);
+    if(qp.get("from")&&!pickup.value){pickup.value=qp.get("from").slice(0,80);pickup.dataset.auto=pickup.value;}
+    if(qp.get("occ")){var ov=qp.get("occ");if([].some.call(occasion.options,function(o){return o.value===ov||o.text===ov;}))occasion.value=ov;}
+  }catch(e){}
 
   var labelOf=function(x){return form.querySelector('label[for="'+x.id+'"]').textContent.toLowerCase();};
   var fail=function(msg,el){err.textContent=msg;if(el){mark(el);el.focus();}return false;};

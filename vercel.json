@@ -1,3 +1,6 @@
 {
-  "regions": ["dub1"]
+  "regions": [
+    "dub1"
+  ],
+  "cleanUrls": true
 }

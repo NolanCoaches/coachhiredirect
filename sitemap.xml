@@ -1,5 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://coachhiredirect.ie/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://coachhiredirect.ie/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://coachhiredirect.ie/</loc><priority>1.0</priority></url>
+  <url><loc>https://coachhiredirect.ie/wedding-coach-hire</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/school-tour-buses</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/corporate-coach-hire</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/airport-transfers</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-tours</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/sports-team-transport</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/event-coach-hire</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/group-day-trips</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-dublin</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-swords</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-malahide</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-blanchardstown</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-lucan</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-tallaght</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-dun-laoghaire</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-bray</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-greystones</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-naas</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-maynooth</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-celbridge</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-ashbourne</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-dunboyne</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-navan</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/coach-hire-drogheda</loc><priority>0.8</priority></url>
+  <url><loc>https://coachhiredirect.ie/privacy</loc><priority>0.2</priority></url>
 </urlset>
